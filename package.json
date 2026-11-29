@@ -51,7 +51,7 @@
     "dexie": "^4.4.6"
   },
   "devDependencies": {
-    "@mengtaoxin/oxc-config": "^0.2.1",
+    "@smtsh/oxc-config": "^0.12.2",
     "fake-indexeddb": "^6.2.5",
     "jsdom": "^31.0.0",
     "oxfmt": "^0.70.0",

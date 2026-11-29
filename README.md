@@ -31,23 +31,23 @@ npm install github:mengtaoxin/tdkit
 ## Usage
 
 ```ts
-import { TdLog, TdLogConfig, TdSettingDict } from '@mengtaoxin/tdkit';
+import { TdLog, TdLogConfig, TdSettingDict } from "@mengtaoxin/tdkit";
 
 TdLogConfig.retainCount(100);
 TdLogConfig.retainDays(30);
 TdLogConfig.maxChars(65535);
 
-await TdLog.info('app started');
-await TdLog.warn('slow request');
-await TdLog.error('request failed');
+await TdLog.info("app started");
+await TdLog.warn("slow request");
+await TdLog.error("request failed");
 
-const page = await TdLog.query({ keyword: 'request', page: 1, pageSize: 20 });
+const page = await TdLog.query({ keyword: "request", page: 1, pageSize: 20 });
 // page.total, page.records — newest first
 
 await TdLog.clean();
 
-await TdSettingDict.set('color', 'blue');
-const color = await TdSettingDict.get('color'); // "blue"
+await TdSettingDict.set("color", "blue");
+const color = await TdSettingDict.get("color"); // "blue"
 ```
 
 ### API
