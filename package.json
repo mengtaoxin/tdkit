@@ -1,6 +1,6 @@
 {
-  "name": "@mengtaoxin/tdkit",
-  "version": "0.3.0",
+  "name": "@smtsh/tdkit",
+  "version": "0.3.1",
   "description": "A TypeScript library for the browser",
   "keywords": [
     "browser",
@@ -10,10 +10,11 @@
     "logging",
     "typescript"
   ],
+  "homepage": "https://github.com/smtsh/tdkit",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mengtaoxin/tdkit.git"
+    "url": "git+https://github.com/smtsh/tdkit.git"
   },
   "files": [
     "dist",

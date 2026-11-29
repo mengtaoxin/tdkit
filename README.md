@@ -10,14 +10,14 @@ Published to [GitHub Packages](https://github.com/features/packages) (not npm).
 2. In the consuming project, add an `.npmrc`:
 
 ```ini
-@mengtaoxin:registry=https://npm.pkg.github.com
+@smtsh:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=YOUR_GITHUB_TOKEN
 ```
 
 3. Install:
 
 ```bash
-npm install @mengtaoxin/tdkit
+npm install @smtsh/tdkit
 ```
 
 Local / git alternatives (no registry):
@@ -25,13 +25,13 @@ Local / git alternatives (no registry):
 ```bash
 npm install /path/to/tdkit
 # or
-npm install github:mengtaoxin/tdkit
+npm install github:smtsh/tdkit
 ```
 
 ## Usage
 
 ```ts
-import { TdLog, TdLogConfig, TdSettingDict } from "@mengtaoxin/tdkit";
+import { TdLog, TdLogConfig, TdSettingDict } from "@smtsh/tdkit";
 
 TdLogConfig.retainCount(100);
 TdLogConfig.retainDays(30);
@@ -73,13 +73,7 @@ npm run verify
 npm run build
 ```
 
-Publish (maintainers):
-
-```bash
-npm publish
-```
-
-Requires a token with `write:packages` and membership on `mengtaoxin/tdkit`.
+Publish (maintainers): push a `v*` tag whose version matches `package.json` (for example `v0.3.1`). The [publish workflow](.github/workflows/publish.yml) publishes `@smtsh/tdkit` to GitHub Packages with `GITHUB_TOKEN`. Requires `packages: write` and membership on `smtsh/tdkit`.
 
 ## License
 
